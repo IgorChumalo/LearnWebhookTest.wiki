@@ -1,0 +1,1 @@
+![](C:\Documents\Igor\AI\ImgNum8_28x28.png )
